@@ -1,0 +1,9 @@
+.idea/
+*.iml
+target/
+.env
+
+# Firebase and Google credentials must never be committed.
+firebase-adminsdk-*.json
+service-account*.json
+credentials*.json
